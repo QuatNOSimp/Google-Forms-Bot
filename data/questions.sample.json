@@ -1,0 +1,80 @@
+{
+  "form_url": "https://forms.gle/ZvTqGyw9DuM6Pa2z9",
+  "form_title": "Khảo sát thói quen học tập (DỮ LIỆU MẪU MÔ PHỎNG)",
+  "source": "SAMPLE",
+  "inspected_at": "2026-12-22T00:00:00+00:00",
+  "questions": [
+    {
+      "id": "q1",
+      "title": "Bạn đang học lớp mấy?",
+      "type": "MULTIPLE_CHOICE",
+      "required": true,
+      "options": ["Lớp 10", "Lớp 11", "Lớp 12"]
+    },
+    {
+      "id": "q2",
+      "title": "Môn học bạn yêu thích? (chọn nhiều)",
+      "type": "CHECKBOXES",
+      "required": true,
+      "options": [
+        "Toán",
+        "Ngữ văn",
+        "Tiếng Anh",
+        "Vật lý",
+        "Hóa học",
+        "Tin học"
+      ]
+    },
+    {
+      "id": "q3",
+      "title": "Mục tiêu học tập ngắn hạn của bạn là gì?",
+      "type": "SHORT_ANSWER",
+      "required": true
+    },
+    {
+      "id": "q4",
+      "title": "Chia sẻ phương pháp tự học hiệu quả của bạn?",
+      "type": "PARAGRAPH",
+      "required": true
+    },
+    {
+      "id": "q5",
+      "title": "Mức độ hài lòng với phương pháp học hiện tại?",
+      "type": "LINEAR_SCALE",
+      "required": true,
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "Rất không hài lòng",
+      "scale_max_label": "Rất hài lòng"
+    },
+    {
+      "id": "q6",
+      "title": "Thời gian tự học mỗi ngày của bạn?",
+      "type": "DROPDOWN",
+      "required": true,
+      "options": ["Dưới 30 phút", "30–60 phút", "1–2 giờ", "Trên 2 giờ"]
+    },
+    {
+      "id": "q7",
+      "title": "Hiệu quả học tập theo thời điểm trong ngày?",
+      "type": "MULTIPLE_CHOICE_GRID",
+      "required": true,
+      "rows": ["Buổi sáng", "Buổi chiều", "Buổi tối"],
+      "columns": ["Hiệu quả cao", "Bình thường", "Kém hiệu quả"]
+    },
+    {
+      "id": "q8",
+      "title": "Tần suất bạn sử dụng các tài nguyên học tập?",
+      "type": "CHECKBOX_GRID",
+      "required": false,
+      "rows": ["Sách giáo khoa", "Video bài giảng", "Ứng dụng học tập"],
+      "columns": ["Hàng ngày", "Vài lần mỗi tuần", "Hiếm khi"]
+    },
+    {
+      "id": "q9",
+      "title": "Email liên hệ (tùy chọn — bot sẽ thay bằng email mô phỏng)",
+      "type": "SHORT_ANSWER",
+      "required": false
+    }
+  ]
+}

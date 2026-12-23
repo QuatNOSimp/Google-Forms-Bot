@@ -1,0 +1,299 @@
+{
+  "form_url": "https://forms.gle/x8SVRgyjTZhWzeJn6",
+  "form_title": "KHẢO SÁT NHU CẦU DU LỊCH VÀ MUA SẮM ĐẶC SẢN QUẢNG NGÃI",
+  "source": "INSPECTOR",
+  "inspected_at": "2026-12-23T02:08:03+00:00",
+  "questions": [
+    {
+      "id": "q1",
+      "title": "Bạn thuộc nhóm đối tượng nào?",
+      "type": "MULTIPLE_CHOICE",
+      "required": true,
+      "options": [
+        "Học sinh / Sinh viên",
+        "Phụ huynh",
+        "Du khách",
+        "Người Quảng Ngãi đang sống xa quê",
+        "Cư dân đang sinh sống tại Quảng Ngãi",
+        "Chủ cơ sở sản xuất / kinh doanh",
+        "Nhóm khác"
+      ],
+      "rows": [],
+      "columns": [],
+      "scale_min": null,
+      "scale_max": null,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q2",
+      "title": "Bạn mua sắm trực tuyến với tần suất như thế nào?",
+      "type": "MULTIPLE_CHOICE",
+      "required": true,
+      "options": [
+        "Hằng tuần hoặc thường xuyên hơn",
+        "Khoảng 2 - 3 lần/tháng",
+        "Khoảng 1 lần/tháng",
+        "Vài tháng một lần",
+        "Hiếm khi",
+        "Chưa từng mua"
+      ],
+      "rows": [],
+      "columns": [],
+      "scale_min": null,
+      "scale_max": null,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q3",
+      "title": "Bạn đã từng mua đặc sản hoặc sản phẩm OCOP có nguồn gốc từ Quảng Ngãi chưa?",
+      "type": "MULTIPLE_CHOICE",
+      "required": true,
+      "options": [
+        "Chưa từng mua",
+        "Đã mua trong 3 tháng gần đây",
+        "Đã mua cách đây 4 - 12 tháng",
+        "Đã mua cách đây hơn 1 năm",
+        "Không nhớ rõ"
+      ],
+      "rows": [],
+      "columns": [],
+      "scale_min": null,
+      "scale_max": null,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q4",
+      "title": "Bạn thường gặp những khó khăn nào khi tìm mua đặc sản Quảng Ngãi?",
+      "type": "CHECKBOXES",
+      "required": true,
+      "options": [
+        "Không biết mua ở đâu uy tín",
+        "Lo ngại hàng giả hoặc hàng kém chất lượng",
+        "Không rõ nguồn gốc và nơi sản xuất",
+        "Thiếu thông tin về thành phần và đặc điểm sản phẩm",
+        "Không biết sản phẩm có chứng nhận OCOP hay không",
+        "Khó tìm hiểu câu chuyện văn hóa của sản phẩm",
+        "Phí vận chuyển cao hoặc giao hàng khó khăn",
+        "Lo ngại sản phẩm hư hỏng trong quá trình vận chuyển",
+        "Giá bán không rõ ràng hoặc khó so sánh",
+        "Tôi không gặp khó khăn đáng kể",
+        "Mục khác:"
+      ],
+      "rows": [],
+      "columns": [],
+      "scale_min": null,
+      "scale_max": null,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q5",
+      "title": "Ngân sách bạn thường dành cho một lần mua đặc sản là bao nhiêu?",
+      "type": "MULTIPLE_CHOICE",
+      "required": true,
+      "options": [
+        "Dưới 100.000 đồng",
+        "100.000 - dưới 300.000 đồng",
+        "300.000 - dưới 500.000 đồng",
+        "500.000 - dưới 1.000.000 đồng",
+        "Từ 1.000.000 đồng trở lên",
+        "Chưa xác định"
+      ],
+      "rows": [],
+      "columns": [],
+      "scale_min": null,
+      "scale_max": null,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q6",
+      "title": "Bạn thường tìm thông tin du lịch qua những nguồn nào?",
+      "type": "CHECKBOXES",
+      "required": true,
+      "options": [
+        "Website / cổng thông tin du lịch chính thức",
+        "Google Search",
+        "Google Maps",
+        "Facebook / Fanpage",
+        "TikTok / YouTube",
+        "Blog / website du lịch",
+        "Bạn bè / người thân",
+        "Các ứng dụng đặt tour và du lịch",
+        "Trợ lý AI",
+        "Mục khác:"
+      ],
+      "rows": [],
+      "columns": [],
+      "scale_min": null,
+      "scale_max": null,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q7",
+      "title": "Bạn thường gặp khó khăn gì khi tìm hiểu và lập kế hoạch du lịch?",
+      "type": "CHECKBOXES",
+      "required": true,
+      "options": [
+        "Thông tin nằm rải rác ở nhiều nguồn",
+        "Khó kiểm tra độ chính xác của thông tin",
+        "Khó tìm địa điểm phù hợp với sở thích",
+        "Khó sắp xếp các điểm đến thành lịch trình hợp lý",
+        "Thiếu thông tin về chi phí",
+        "Khó tìm hiểu đặc sản và địa điểm mua quà",
+        "Thiếu thông tin văn hóa và lịch sử địa phương",
+        "Khó tìm đường hoặc xác định vị trí",
+        "Tôi không gặp khó khăn đáng kể",
+        "Mục khác:"
+      ],
+      "rows": [],
+      "columns": [],
+      "scale_min": null,
+      "scale_max": null,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q8",
+      "title": "Bạn đánh giá mức độ hấp dẫn của ý tưởng nền tảng này như thế nào?",
+      "type": "LINEAR_SCALE",
+      "required": true,
+      "options": [],
+      "rows": [],
+      "columns": [],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q9",
+      "title": "Bạn quan tâm đến những tính năng sau ở mức độ nào?",
+      "type": "MULTIPLE_CHOICE_GRID",
+      "required": true,
+      "options": [],
+      "rows": [
+        "Bản đồ và chỉ đường đến các địa điểm du lịch",
+        "Lịch trình du lịch gợi ý theo thời gian và sở thích",
+        "Gian hàng có thông tin xác minh nguồn gốc sản phẩm",
+        "Câu chuyện văn hóa gắn với từng sản phẩm",
+        "Trợ lý AI hỗ trợ tìm kiếm thông tin",
+        "Dịch thông tin sang nhiều ngôn ngữ",
+        "Mã QR hỗ trợ truy xuất nguồn gốc",
+        "Cài đặt website như một ứng dụng trên điện thoại"
+      ],
+      "columns": [
+        "1 - Hoàn toàn không quan tâm",
+        "2 - Ít quan tâm",
+        "3 - Bình thường",
+        "4 - Quan tâm",
+        "5 - Rất quan tâm"
+      ],
+      "scale_min": null,
+      "scale_max": null,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q10",
+      "title": "Bạn tin tưởng trợ lý AI ở mức nào nếu trợ lý chỉ trả lời dựa trên dữ liệu đã được kiểm chứng và nói rõ khi chưa có thông tin?",
+      "type": "LINEAR_SCALE",
+      "required": true,
+      "options": [],
+      "rows": [],
+      "columns": [],
+      "scale_min": 1,
+      "scale_max": 5,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q11",
+      "title": "Những yếu tố nào sẽ giúp bạn tin tưởng một sản phẩm trên nền tảng hơn?",
+      "type": "CHECKBOXES",
+      "required": true,
+      "options": [
+        "Thông tin rõ ràng về cơ sở sản xuất",
+        "Địa chỉ và thông tin liên hệ của đơn vị sản xuất",
+        "Giấy chứng nhận OCOP hoặc chứng nhận liên quan còn hiệu lực",
+        "Thông tin về thành phần và quy trình sản xuất",
+        "Hình ảnh thực tế của sản phẩm và cơ sở",
+        "Mã QR truy xuất nguồn gốc có dữ liệu kiểm chứng",
+        "Đánh giá từ khách hàng đã mua",
+        "Thông tin được xác nhận bởi cơ quan hoặc tổ chức có thẩm quyền",
+        "Mục khác:"
+      ],
+      "rows": [],
+      "columns": [],
+      "scale_min": null,
+      "scale_max": null,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q12",
+      "title": "Sau khi thử website, bạn thực hiện các nhiệm vụ sau với kết quả như thế nào?",
+      "type": "MULTIPLE_CHOICE_GRID",
+      "required": true,
+      "options": [],
+      "rows": [
+        "Nhiệm vụ 1: Tìm và xem chi tiết một lịch trình du lịch.",
+        "Nhiệm vụ 2: Tìm một sản phẩm trong gian hàng.",
+        "Nhiệm vụ 3: Đặt một câu hỏi cho trợ lý AI."
+      ],
+      "columns": [
+        "Hoàn thành dễ dàng",
+        "Hoàn thành nhưng gặp khó khăn",
+        "Không hoàn thành được",
+        "Không thử nhiệm vụ này"
+      ],
+      "scale_min": null,
+      "scale_max": null,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q13",
+      "title": "Bạn đánh giá trải nghiệm website ở mức độ nào?",
+      "type": "MULTIPLE_CHOICE_GRID",
+      "required": true,
+      "options": [],
+      "rows": [
+        "Mức độ dễ sử dụng",
+        "Tốc độ tải và phản hồi",
+        "Giao diện và cách trình bày",
+        "Mức độ đáng tin cậy của thông tin",
+        "Khả năng bạn giới thiệu website cho người khác"
+      ],
+      "columns": [
+        "1 - Rất thấp",
+        "2 - Thấp",
+        "3 - Trung bình",
+        "4 - Tốt",
+        "5 - Rất tốt",
+        "Chưa đánh giá được"
+      ],
+      "scale_min": null,
+      "scale_max": null,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    },
+    {
+      "id": "q14",
+      "title": "Bạn có thể chia sẻ lỗi gặp phải, điều bạn thích nhất hoặc điều cần cải thiện nhất trên website không?",
+      "type": "PARAGRAPH",
+      "required": false,
+      "options": [],
+      "rows": [],
+      "columns": [],
+      "scale_min": null,
+      "scale_max": null,
+      "scale_min_label": "",
+      "scale_max_label": ""
+    }
+  ]
+}
