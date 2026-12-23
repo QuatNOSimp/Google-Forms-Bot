@@ -1,0 +1,7 @@
+# Python 3.11+ — ChromeDriver do Selenium Manager tự quản lý (không cần webdriver-manager)
+selenium>=4.27,<5.0
+Faker>=33.0
+google-api-python-client>=2.160.0
+google-auth>=2.37.0
+google-auth-httplib2>=0.2.0
+python-dotenv>=1.0.1

@@ -1,0 +1,16 @@
+# Bảo mật — KHÔNG commit
+.env
+credentials/
+
+# Dữ liệu chạy máy
+logs/
+output/
+data/responses.json
+data/questions.json
+data/questions.backup.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
