@@ -1,0 +1,97 @@
+{
+  "generated_at": "2026-12-23T03:17:12+00:00",
+  "questions": {
+    "available": true,
+    "form_title": "KHẢO SÁT NHU CẦU DU LỊCH VÀ MUA SẮM ĐẶC SẢN QUẢNG NGÃI",
+    "source": "INSPECTOR",
+    "total": 14,
+    "recognized": 14,
+    "unknown": 0,
+    "unknown_titles": []
+  },
+  "generation": {
+    "available": true,
+    "run_id": "RUN-20261223-090935-a7abc3",
+    "seed": 1903306498,
+    "record_count": 100,
+    "generated_at": "2026-12-23T02:09:35+00:00",
+    "data_type": "SYNTHETIC"
+  },
+  "validation": {
+    "run_id": "RUN-20261223-090935-a7abc3",
+    "checked_at": "2026-12-23T02:09:43+00:00",
+    "total": 100,
+    "valid": 100,
+    "invalid": 0,
+    "duplicates": 0,
+    "passed": true,
+    "checks": {
+      "exact_100": true,
+      "no_duplicates": true,
+      "required_answered": true,
+      "valid_options": true,
+      "scale_in_range": true,
+      "correct_types": true,
+      "no_missing_fields": true,
+      "synthetic_label": true
+    },
+    "errors": []
+  },
+  "sheets": {
+    "available": false
+  },
+  "form_test": {
+    "tested_at": "2026-12-23T03:13:09+00:00",
+    "url": "https://forms.gle/x8SVRgyjTZhWzeJn6",
+    "status": "PASS",
+    "load_ok": true,
+    "closed": false,
+    "login_required": false,
+    "captcha": false,
+    "schema_question_count": 14,
+    "dom_question_count": 14,
+    "count_mismatch": false,
+    "type_mismatches": [],
+    "required_mismatches": [],
+    "title_mismatches": [],
+    "unknown_questions": [],
+    "interactable": 14,
+    "not_interactable": [],
+    "required_validation": "OK",
+    "test_submission": {
+      "performed": true,
+      "confirmed": true,
+      "mode": "RANDOM",
+      "attempt_count": 5,
+      "confirmed_count": 5,
+      "attempts": [
+        {
+          "performed": true,
+          "confirmed": true,
+          "mode": "RANDOM"
+        },
+        {
+          "performed": true,
+          "confirmed": true,
+          "mode": "RANDOM"
+        },
+        {
+          "performed": true,
+          "confirmed": true,
+          "mode": "RANDOM"
+        },
+        {
+          "performed": true,
+          "confirmed": true,
+          "mode": "RANDOM"
+        },
+        {
+          "performed": true,
+          "confirmed": true,
+          "mode": "RANDOM"
+        }
+      ],
+      "reason": ""
+    }
+  }
+}

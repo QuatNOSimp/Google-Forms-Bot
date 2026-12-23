@@ -1,0 +1,20 @@
+{
+  "run_id": "RUN-20261223-090935-a7abc3",
+  "checked_at": "2026-12-23T02:09:43+00:00",
+  "total": 100,
+  "valid": 100,
+  "invalid": 0,
+  "duplicates": 0,
+  "passed": true,
+  "checks": {
+    "exact_100": true,
+    "no_duplicates": true,
+    "required_answered": true,
+    "valid_options": true,
+    "scale_in_range": true,
+    "correct_types": true,
+    "no_missing_fields": true,
+    "synthetic_label": true
+  },
+  "errors": []
+}
